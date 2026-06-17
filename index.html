@@ -20,20 +20,32 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="#inicio" aria-label="Vipex Agency inicio">
-        <span class="brand-mark" aria-hidden="true">VX</span>
-        <span>Vipex Agency</span>
-      </a>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
-      <nav class="nav" aria-label="Navegación principal">
-        <a href="#servicios">Servicios</a>
-        <a href="#proceso">Cómo trabajamos</a>
-        <a href="#contacto">Contacto</a>
-      </nav>
+    <header class="site-header">
+      <div class="header-content">
+        <a class="brand" href="#inicio" aria-label="Vipex Agency inicio">
+          <span class="brand-mark" aria-hidden="true">VX</span>
+          <span>Vipex Agency</span>
+        </a>
+
+        <div class="nav-wrapper">
+          <!-- Mobile menu button -->
+          <button class="nav-toggle" aria-label="Abrir menú de navegación" aria-controls="primary-menu" aria-expanded="false">
+            <span class="nav-toggle-icon" aria-hidden="true"></span>
+          </button>
+
+          <nav class="nav" id="primary-menu" aria-label="Navegación principal">
+            <a href="#servicios">Servicios</a>
+            <a href="#proceso">Cómo trabajamos</a>
+            <a href="#contacto">Contacto</a>
+          </nav>
+        </div>
+      </div>
     </header>
 
-    <main>
+    <main id="main-content">
       <section id="inicio" class="hero section">
         <div class="hero-grid">
           <div class="hero-copy">
